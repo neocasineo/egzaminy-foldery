@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    // if (warunek_logiczny) {
+    // // instrukcje do wykonania, jeśli warunek jest prawdziwy
+    // } else {
+    // // instrukcje do wykonania, jeśli warunek jest fałszywy
+    // }
+
+    // przykłady:
+
+    // var pin = prompt("Podaj numer PIN:");
+    // if (pin == 1945) {
+    //     alert("Poprawny numer PIN. Dostęp do konta uzyskany.");
+    // } else {
+    //     alert("Niepoprawny numer PIN! Spróbuj ponownie.");
+    // }
+
+    // spójnik OR
+
+    // function check_values() {
+    // var a = document.getElementById("liczba1").value;
+    // var b = document.getElementById("liczba2").value;
+    //     if (a == "" || b == "") {
+    //         alert("Proszę uzupełnić obie liczby!");
+    //     }
+    // }
+
+    // spójnik AND
+
+    // var login = prompt("Podaj login:");
+    // var haslo = prompt("Podaj hasło:");
+    // if (login == "admin" && haslo == "5up3Rt4jn3h@sl0_4adm1N") {
+    //     alert("Poprawne logowanie. Witamy w systemie!");
+    // } else {
+    //     alert("Niepoprawne dane logowania.");
+    // }
+
+    // else if
+
+    var wiek = prompt("Podaj swój wiek:");
+    if (wiek >= 35) {
+        alert("Możesz zostać prezydentem i jesteś osobą pełnoletnią");
+    } else if (wiek >= 18) {
+        alert("Jesteś osobą pełnoletnią, ale nie możesz jeszcze zostać prezydentem");
+    } else {
+        alert("Nie jesteś osobą pełnoletnią oraz nie możesz jeszcze zostać prezydentem");
+    }
+</script>
+</body>
+</html>

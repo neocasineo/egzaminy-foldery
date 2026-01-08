@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <form id="formularz">
+        <label>Imię: <input type="text" name="imie"></label><br>
+        <label>Nazwisko: <input type="text" name="nazwisko"></label><br>
+        <input type="reset" value="Resetuj" onclick="return potwierdzReset();">
+    </form> -->
+<script>
+    // Okna dialogowe przeglądarki
+
+    // Okno alert()
+
+    // alert("Witaj świecie");
+    // let liczba = 10;
+    // alert("Wartość zmiennej liczba: " + liczba);
+
+    // Okno prompt()
+
+    // let wynik = prompt("Jak masz na imię?");
+
+    // Okno confirm()
+
+    // function potwierdzReset() {
+    //     return confirm("Czy na pewno chcesz wyczyścić formularz?");
+    // }
+
+    // obiekt math - matematyka w js
+
+    // Math.round(x) – zaokrągla liczbę do najbliższej liczby całkowitej.
+    // Math.round(4.3);  // 4
+    // Math.round(4.6);  // 5
+
+    // Math.floor(x) – zaokrągla liczbę w dół (do najbliższej mniejszej lub równej).
+    // Math.floor(5.9);   // 5
+    // Math.floor(-2.1);  // -3
+
+    // Math.ceil(x) – zaokrągla liczbę w górę (do najbliższej większej lub równej).
+    // Math.ceil(3.1);   // 4
+    // Math.ceil(-3.1);  // -3
+
+    // Math.abs(x) – zwraca wartość bezwzględną liczby.
+    // Math.abs(-7);  // 7
+    // Math.abs(7);   // 7
+
+    // Math.sqrt(x) – pierwiastek kwadratowy.
+    // Math.sqrt(25);   // 5
+    // Math.sqrt(-1);   // NaN
+
+    // Math.pow(x, y) – potęguje liczbę x do potęgi y.
+    // Math.pow(2, 3);   // 8
+
+    // Math.max(…) – największa liczba z podanych argumentów.
+    // Math.max(3, 9, 1);  // 9
+
+    // Math.min(…) – najmniejsza liczba z podanych argumentów.
+    // Math.min(3, 9, 1);  // 1
+
+    // Math.random() – losowa liczba z zakresu <0; 1). Generowanie liczb losowych omówimy dokładniej w następnej części 
+    // tej lekcji – to często występująca mechanika na egzaminach. Przykład podstawowy:
+    // Math.random();  // np. 0.5321
+
+    // Math.trunc(x) – ang. truncate = ucięcie, ścięcie – metoda ucina część dziesiętną liczby (bez jej zaokrąglania):
+    // Math.trunc(4.9);   // 4
+    // Math.trunc(-4.9);  // -4
+
+    // Math.sign(x) – zwraca znak liczby jako wartość: 1, -1 lub 0.
+    // Math.sign(-10);  // -1
+    // Math.sign(0);    // 0
+    // Math.sign(5);    // 1
+
+    // Math.cbrt(x) – pierwiastek trzeciego stopnia (∛x).
+    // Math.cbrt(27);   // 3
+
+    // Math.log(x) – logarytm naturalny (log przy podstawie e).
+    // Math.log(Math.E);  // 1
+
+    // Math.exp(x) – e do potęgi x (czyli e^x).
+    // Math.exp(1);   // ~2.718
+
+    // Math.sin(x), Math.cos(x), Math.tan(x), Math.asin(x), Math.acos(x), Math.atan(x) – metody obliczania 
+    // funkcji trygonometrycznych (nazwy metody mówią same za siebie), 
+    // natomiast co warto wiedzieć – jednostką miary kąta x są radiany:
+    // var x = 0.523599;  // Miara w radianach kąta 30 stopni
+    // Math.sin(x);       // Sinus kąta 30 stopni to 0.5
+
+    // Math.random()
+
+    // 1. Losowanie liczby całkowitej z przedziału od 0 do n–1
+    // let losowa = Math.floor(Math.random() * 10); // liczba od 0 do 9
+
+    // 2. Losowanie liczby całkowitej z przedziału od a do b (włącznie z b)
+    // let a = 5;
+    // let b = 12;
+    // let losowa = Math.floor(Math.random() * (b - a + 1)) + a;
+
+    // 3. Losowanie liczby zmiennoprzecinkowej z przedziału a do b (bez b)
+    // let a = 2.5;
+    // let b = 5.0;
+    // let losowa = Math.random() * (b - a) + a;
+
+    // 4. Wylosuj czterocyfrowy kod PIN
+    // let pin = Math.floor(1000 + Math.random() * 9000); // od 1000 do 9999
+
+    // 5. Rzut kostką sześciościenną (1–6)
+    // let kostka = Math.floor(Math.random() * 6) + 1;
+
+    // 6. Losowy wybór elementu (jego indeksu) z tablicy
+    // let kolory = ["czerwony", "zielony", "niebieski"];
+    // let losowyIndeks = Math.floor(Math.random() * kolory.length);
+    // let kolor = kolory[losowyIndeks];
+
+    // Date - data i czas
+
+    // let teraz = new Date();
+    // alert(teraz);
+
+    // let data = new Date("2024-05-12");
+
+    // getFullYear() – zwraca rok (np. 2025)
+    // getMonth() – zwraca miesiąc od 0 do 11 (styczeń = 0)
+    // getDate() – zwraca dzień miesiąca (1–31)
+    // getDay() – zwraca dzień tygodnia (0 = niedziela, 6 = sobota)
+    // getHours(), getMinutes(), getSeconds() – czas: godziny, minuty, sekundy
+
+    // let dzis = new Date();
+    // alert("Rok: " + dzis.getFullYear());
+    // alert("Miesiąc: " + (dzis.getMonth() + 1));
+    // alert("Dzień: " + dzis.getDate());
+    // alert("Godzina: " + dzis.getHours() + ":" + dzis.getMinutes());
+
+    // przykłady:
+
+    // obliczanie wieku użytkownika
+
+    // let rokUrodzenia = 2005;
+    // let teraz = new Date();
+    // let wiek = teraz.getFullYear() - rokUrodzenia;
+    // console.log("Użytkownik ma " + wiek + " lat.");
+
+    // formatowanie daty
+
+    // let dzisiaj = new Date();
+    // console.log(dzisiaj.toLocaleDateString()); // np. "30.04.2025"
+
+    // date pozwala na porownywanie czasu
+    
+    // let start = new Date();
+    // // jakaś operacja lub funkcja której czas chcemy zmierzyć
+    // let koniec = new Date();
+    // let roznica = koniec.getTime() - start.getTime();
+    // console.log("Czas wykonania: " + roznica + " ms");
+
+    // let d = new Date();
+    // d.setFullYear(2000);
+    // d.setMonth(0); // styczeń
+    // d.setDate(1);
+    // console.log(d.toLocaleDateString()); // "01.01.2000"
+
+    
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- innerText -->
+
+    <!-- <h2 class="tytul">Wylosuję dla Ciebie liczbę z przedziału od 1 do 100!</h2>
+    <button onclick="losujLiczbe()">Wylosuj dla mnie liczbę</button> -->
+
+    <!-- innerHTML -->
+
+    <!-- <h2 class="tytul">Wylosuję dla Ciebie liczbę z przedziału od 1 do 100!</h2>
+    <button onclick="losujLiczbe()">Wylosuj dla mnie liczbę</button> -->
+
+    <!-- textContent -->
+
+    <!-- <style> .napis { display:none; } </style>
+    <p class="napis">Tajemnicza, ukryta na stronie treść akapitu.</p> 
+    <button onclick="pokazZawartosc()">Odczytaj niewidoczną treść</button> -->
+
+    <!-- outerHTML -->
+
+    <!-- <p id="tekst">To jest paragraf.</p>
+    <button onclick="zmienOuterHTML()">Zmień także rodzaj znacznika</button> -->
+<script>
+    // innerText
+
+    // function losujLiczbe() {
+    //     // Pobieramy nagłówek na podstawie klasy CSS (stąd kropka)
+    //     var naglowek = document.querySelector(".tytul");
+    //     // Losujemy liczbę z przedziału 1–100 (obiekt Math)
+    //     var losowa = Math.floor(Math.random() * 100) + 1;
+    //     // Podmieniamy tekst nagłówka na wylosowaną liczbę
+    //     naglowek.innerText = "Twoja liczba to: " + losowa + ". Jeszcze raz?";
+    // }
+
+    // innerHTML
+
+    // function losujLiczbe() {
+    //     // Pobieramy nagłówek na podstawie klasy CSS (stąd kropka)
+    //     var naglowek = document.querySelector(".tytul");
+    //     // Losujemy liczbę z przedziału 1–100 (obiekt Math)
+    //     var losowa = Math.floor(Math.random() * 100) + 1;
+    //     // Podmieniamy tekst nagłówka na wylosowaną liczbę
+    //     naglowek.innerHTML = "Twoja liczba to: <u>" + losowa + "</u>. Jeszcze raz?";
+    // }
+
+    // textContent
+
+    // function pokazZawartosc() 
+    // {
+    //     var akapit = document.querySelector(".napis"); 
+    
+    //     alert(akapit.textContent);
+    //     alert(akapit.innerText);
+    // }
+
+    // outerHTML
+
+    // function zmienOuterHTML() { 
+    //     var tekst = document.getElementById("tekst");
+    //     tekst.outerHTML = "<h2>Czary mary - teraz to nagłówek!</h2>"; 
+    // }
+
+    // interpolacje
+
+    // let imie = "Kasia";
+    // console.log("Witaj, " + imie + "!");
+    // // wystarczający zapis, lecz łatwo się pomylić
+
+    // let imie = "Kasia";
+    // console.log(`Witaj, ${imie}!`);
+    // // interpolacja z użyciem zapisu ${zmienna}, bardziej czytelne
+
+    // let imie = "Kasia";
+    // let nazwisko = "Nowak";
+    // let wiek = 18;
+    // // template strings
+    // console.log(`Użytkownik: ${imie} ${nazwisko}, wiek: ${wiek} lat`);
+    // // klasyczna konkatenacja - zapis dłuższy oraz łatwiej tu o literówkę!
+    // console.log("Użytkownik: " + imie + " " + nazwisko + ", wiek: " + wiek + " lat");
+</script>
+</body>
+</html>

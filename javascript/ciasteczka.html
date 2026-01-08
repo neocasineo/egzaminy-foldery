@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <div id="wynik"></div>
+    <button onclick="ustawCiasteczko()">Ustaw ciasteczko</button> -->
+
+    <div id="wynik"></div>
+    <button onclick="pokazCiasteczko()">Czy już odwiedzono?</button>
+    <button onclick="usunCiasteczko()">Usuń ciasteczko</button>
+    <button onclick="ustawTymczasoweCiasteczko()">Ustaw ciasteczko na 10 sekund</button>
+<script>
+    // function ustawCiasteczko() {
+    //     document.cookie = "odwiedzono=1; expires=Fri, 31 Dec 2025 23:59:59 GMT; path=/";
+    //     document.getElementById("wynik").innerHTML = "Ciasteczko zostało zapisane!";
+    // }
+
+    // function pobierzCiasteczko(nazwa) {
+    //     let ciasteczka = document.cookie.split("; ");
+    //     for (let i = 0; i < ciasteczka.length; i++) {
+    //         let para = ciasteczka[i].split("=");
+    //         if (para[0] === nazwa) {
+    //             return para[1];
+    //         }
+    //     }
+    //     return null;
+    // }
+    // function pokazCiasteczko() {
+    //     let odwiedzono = pobierzCiasteczko("odwiedzono");
+    //     let komunikat = (odwiedzono === "1") 
+    //         ? "To nie jest Twoja pierwsza wizyta!" 
+    //         : "Wygląda na to, że jesteś tu pierwszy raz lub ciasteczko wygasło.";
+    //     document.getElementById("wynik").innerHTML = komunikat;
+    // }
+
+    // function usunCiasteczko() {
+    //     document.cookie = "odwiedzono=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+    //     document.getElementById("wynik").innerHTML = "Ciasteczko zostało usunięte.";
+    // } - metoda 1, usunięcie
+
+    // function ustawTymczasoweCiasteczko() {
+    // let teraz = new Date();
+    // teraz.setSeconds(teraz.getSeconds() + 10); // dodajemy 10 sekund
+    // document.cookie = "odwiedzono=1; expires=" + teraz.toUTCString() + "; path=/";
+    // document.getElementById("wynik").innerHTML = "Ustawiono tymczasowe ciasteczko (10 s).";
+    // } metoda 2 - tymczasowe ustawienie ciasteczka
+</script>
+</body>
+</html>

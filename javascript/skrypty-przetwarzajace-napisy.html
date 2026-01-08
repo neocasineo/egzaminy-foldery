@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    // let napis = "JavaScript"; 
+    // alert(napis[2]); // wypisze literę "v"
+
+    // let napis = "JavaScript"; 
+    // napis[5] = "k"; // To nie zadziała!
+    // napis[7] = "y"; // To nie zadziała!
+    // alert(napis);
+
+    // jak poprawnie zmodyfikować litery w napisie?
+
+    // let napis = "JavaScript";
+    // let nowyNapis = "";
+    // for (var i = 0; i < napis.length; i++) {
+    //     if (i == 5) nowyNapis += "k";
+    //     else if (i == 7) nowyNapis += "y";
+    //     else nowyNapis += napis[i];
+    // }
+    // alert(nowyNapis); // wypisze: JavaSkrypt
+
+    // spradzanie dlugosci - length
+
+    // let imie = "Damian"; 
+    // alert(imie.length); // wypisze: 6
+
+    // let haslo = "qwerty";
+    // if (haslo.length < 8) { 
+    //     alert("Hasło musi posiadać przynajmniej 8 znaków!"); 
+    // } else { 
+    //     alert("Hasło jest wystarczająco długie!"); 
+    // }
+
+    // odczytywanie pojedynczego znaku - charAt()
+
+    // let napis = "JavaScript"; 
+    // alert(napis.charAt(2)); // wypisze literę "v"
+
+    // odczytanie kodu ASCII znau - charCodeAt()
+
+    // let napis = "ABC123";
+    // for (let i = 0; i < napis.length; i++) {
+    //     let znak = napis.charAt(i);
+    //     let kod = napis.charCodeAt(i);
+    //     alert(znak + "ma kod ASCII " + kod);
+    // }
+
+    // wyszukiwanie w tekście – indexOf(), lastIndexOf(), search()
+
+    // let napis = "JavaScript";
+    // let wynik1 = napis.indexOf("a");
+    // alert("Indeks pierwszego a: " + wynik1); // 1
+    // let wynik2 = napis.indexOf("Script");
+    // alert("Indeks napisu Script: " + wynik2); // 4
+    // let wynik3 = napis.indexOf("x");
+    // alert("Indeks litery x: " + wynik3); // -1, bo x nie wystąpiło
+
+    // let napis = "JavaScript";
+    // let wynik4 = napis.lastIndexOf("a");
+    // alert("Ostatni indeks litery a: " + wynik4); // 3
+    // let wynik5 = napis.lastIndexOf("J");
+    // alert("Ostatni indeks litery J: " + wynik5); // 0
+    // let wynik6 = napis.lastIndexOf("x");
+    // alert("Ostatni indeks litery x: " + wynik6); // -1, bo x nie wystąpiło
+
+    // let napis = "JavaScript";
+    // let wynik7 = napis.search("Script");
+    // alert("Indeks frazy Script: " + wynik7); // 4
+    // let wynik8 = napis.search(/script/); // bez flagi i – rozróżnia wielkość liter
+    // alert("Indeks frazy script: " + wynik8); // -1, bo jest Script, ale nie script
+    // let wynik9 = napis.search(/script/i); // z flagą i – ignoruje wielkość liter
+    // alert("Indeks frazy script bez uwzględniania wielkości liter : " + wynik9); // 4
+
+    // wycinanie fragmentów tekstu – slice(), substring(), substr()
+
+    // slice(start, end), substring(start, end) oraz  substr(start, length)
+
+    // let napis = "JavaScript";
+    // let wynik1 = napis.slice(4, 10); // "Script"
+    // alert("Wynik slice(4, 10): " + wynik1);
+    // let wynik2 = napis.slice(-3); // ostatnie 3 litery - "ipt"
+    // alert("Wynik slice(-3): " + wynik2);
+
+    // let napis = "JavaScript";
+    // let wynik3 = napis.substring(4, 10); // "Script"
+    // alert("Wynik substring(4, 10): " + wynik3);
+    // let wynik4 = napis.substring(10, 4); // też "Script" (bo zamieni indeksy miejscami)
+    // alert("Wynik substring(10, 4): " + wynik4);
+    // let wynik5 = napis.substring(-3); // potraktuje -3 jako 0
+    // alert("Wynik substring(-3): " + wynik5); // "JavaScript"
+
+    // let napis = "JavaScript";
+    // let wynik6 = napis.substr(4, 6); // "Script"
+    // alert("Wynik substr(4, 6): " + wynik6);
+    // let wynik7 = napis.substr(-3); // "ipt"
+    // alert("Wynik substr(-3): " + wynik7);
+
+    // “podmiana” fragmentu tekstu – replace()
+
+    // let napis1 = "Anna ma kota";
+    // let napis2 = napis1.replace("kota", "psa");
+    // alert(napis2); // Wynik: "Anna ma psa"
+
+    // let tekst = "kot, kot, kot";
+    // let wynik1 = tekst.replace("kot", "pies");
+    // alert(wynik1); // Wynik: "pies, kot, kot"
+
+    // let tekst = "kot, kot, kot";
+    // let wynik2 = tekst.replace(/kot/g, "pies");
+    // alert(wynik2); // Wynik: "pies, pies, pies"
+
+    // let tekst = "JavaScript to nie javascript";
+    // let wynik1 = tekst.replace("javascript", "Python");
+    // alert(wynik1); // "JavaScript to nie Python" - zamiana dla słowa z małym j, nie z dużym J
+
+    // let tekst = "JavaScript to nie javascript";
+    // let wynik2 = tekst.replace(/javascript/i, "Python");
+    // alert(wynik2); // "Python to nie javascript - zamiana już dla pierwszego wystąpienia mimo dużego J"
+
+    // zmiana wielkości liter – toLowerCase(), toUpperCase()
+
+    // let napis = "Ala ma kota";
+    // let maly = napis.toLowerCase();
+    // let duzy = napis.toUpperCase();
+    // alert(maly); // "ala ma kota"
+    // alert(duzy); // "ALA MA KOTA"
+
+    // podział tekstu na części – metoda split()
+
+    // let zdanie = "To jest egzamin INF.03";
+    // let tablica = zdanie.split(" ");
+    // alert(tablica[2]); // wypisze: egzamin - trzecia szuflada tablicy
+
+    // let zdanie = "To jest bardzo ważny egzamin zawodowy INF.03";
+    // let tablica_na_trzy_szuflady = zdanie.split(" ", 3);
+    // alert(tablica_na_trzy_szuflady[2]); // wypisze: bardzo i to ostatnia szuflada!
+
+    
+</script>
+</body>
+</html>

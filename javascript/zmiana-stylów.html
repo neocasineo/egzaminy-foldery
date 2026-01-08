@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<p id="napis">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+<button onclick="zmienStyl()">Zmień styl</button>
+<script>
+//     function zmienStyl() {
+//     var paragraf = document.getElementById("napis"); //uchwyt akapitu
+//     // Wykorzystujemy właściwość style aby zmienić konkretne, wybrane wartości w CSS:
+//     paragraf.style.color = "red";
+//     paragraf.style.fontSize = "24px";
+// }
+
+    // warunkowa zmiana stylów
+
+    function sprawdz() {
+        let liczba = document.getElementById("pole").value;
+        liczba = parseFloat(liczba);
+        let input = document.getElementById("pole");
+        if (liczba > 100) {
+            input.style.backgroundColor = "lightgreen";
+        } else {
+            input.style.backgroundColor = "tomato";
+        }
+    }
+</script>
+</body>
+</html>

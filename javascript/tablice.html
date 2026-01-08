@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    // let owoce = ["Jabłko", "Banan", "Gruszka"]; - najprostszy sposob tworzenia tablic
+
+    // let owoce = new Array("Jabłko", "Banan", "Gruszka"); - inny sposób tworzenia tablic
+
+    // let pusta = new Array(3); - jeśli podamy jedną liczbę, będzie ona traktowana jako rozmiar tablicy
+    // console.log(pusta);  // [ <3 empty items> ]
+
+    // let owoce = [];
+    // owoce[0] = "Jabłko";
+    // owoce[1] = "Banan";
+    // owoce.push("Gruszka");
+
+    // let liczby = new Array(5).fill(0);  // [0, 0, 0, 0, 0] - wypełnianie wartościami metodą fill
+
+    // dodawanie i usuwanie elementów
+
+    // owoce.push("Śliwka"); - push oznacza dodanie elementu na koncu tablicy
+    // console.log(owoce);
+    
+    // owoce.unshift("Wiśnia"); - unshift wstawia element na początek tablicy
+    // console.log(owoce);  // ["Wiśnia", "Jabłko", "Banan", "Gruszka", "Śliwka"]
+    
+    // let owoce = ["Wiśnia", "Jabłko", "Banan", "Gruszka", "Śliwka"]; - pop usuwa ostatni element tablicy
+    // owoce.pop();
+    // console.log(owoce);  // ["Wiśnia", "Jabłko", "Banan", "Gruszka"]
+
+    // let owoce = ["Wiśnia", "Jabłko", "Banan", "Gruszka"]; - unshift usuwa pierwszy element tablicy (indeks 0)
+    // owoce.shift();
+    // console.log(owoce);   // ["Jabłko", "Banan", "Gruszka"]
+
+    // splice()
+
+    // tablica.splice(start, ile, [noweElementy...]);
+    // start – indeks, od którego zaczynamy operację,
+    // ile – ile elementów chcemy usunąć,
+    // [noweElementy...] – (opcjonalne) elementy, które chcemy wstawić w miejsce usuwanych.
+
+    // przykłady:
+
+    // let owoce = ["Jabłko", "Banan", "Gruszka"];
+    // owoce.splice(0, 2);
+    // console.log(owoce);  // ["Gruszka"]
+
+    // let owoce = ["Jabłko", "Banan", "Gruszka"];
+    // owoce.splice(1, 0, "Malina");
+    // console.log(owoce);  // ["Jabłko", "Malina", "Banan", "Gruszka"]
+
+    // let owoce = ["Jabłko", "Banan", "Gruszka"];
+    // owoce.splice(2, 1, "Wiśnia");
+    // console.log(owoce);  // ["Jabłko", "Banan", "Wiśnia"]
+
+    // iterowanie po tablicy
+
+    // let owoce = ["Jabłko", "Banan", "Gruszka"];
+    // for (let i = 0; i < owoce.length; i++) {
+    // console.log(owoce[i]);
+    // }
+
+    // owoce.forEach(function(owoc) {
+    // console.log(owoc);
+    // });
+
+    // for (let owoc of owoce) {
+    // console.log(owoc);
+    // }
+    // 3 sposoby na iterowanie tablicy
+
+    // sprawdzanie, czy element istnieje w tablicy
+
+    // let owoce = ["Jabłko", "Banan", "Gruszka"];
+    // console.log(owoce.includes("Banan"));   // true
+    // console.log(owoce.includes("Mango"));   // false
+    // console.log(owoce.indexOf("Gruszka"));  // 2
+    // console.log(owoce.indexOf("Mango"));    // -1
+
+    // łączenie i modyfikowanie tablic
+
+    // let owoce = ["Jabłko", "Banan", "Gruszka"];
+    // let warzywa = ["Marchew", "Ziemniak"];
+    // let produkty = owoce.concat(warzywa);
+
+    // console.log(produkty); 
+    // // ["Jabłko", "Banan", "Gruszka", "Marchew", "Ziemniak"]
+
+    // owoce.reverse();
+    // console.log(owoce); 
+    // // ["Gruszka", "Banan", "Jabłko"]
+
+    // owoce.sort();
+    // console.log(owoce); 
+    // // ["Banan", "Gruszka", "Jabłko"]
+
+    // konwersja na łańcuch i vice versa
+
+    // let owoce = ["Jabłko", "Banan", "Gruszka"];
+    // let napis = owoce.join(" ");
+    // console.log(napis);   // "Jabłko Banan Gruszka"
+    // let tekst = "Ala ma kota";
+    // let slowa = tekst.split(" ");
+    // console.log(slowa);   // ["Ala", "ma", "kota"]
+</script>
+</body>
+</html>

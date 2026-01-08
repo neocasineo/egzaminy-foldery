@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <!-- getElementById     -->
+
+        <!-- <input type="text" id="imie" placeholder="Wpisz swoje imię">
+        <button onclick="pobierzImie()">Pobierz wartość</button>
+        <p id="wynik"></p> -->
+
+        <!-- querySelector() -->
+        
+        <!-- <p class="tekst">Lorem ipsum dolor sit amet.</p>
+        <p class="tekst">Nullam vulputate dolor non purus tristique, vel rutrum nulla dictum.</p>
+        <button onclick="zmienKolor()">Zmień kolor na niebieski</button> -->
+
+        <!-- querySelectorAll() -->
+
+        <!-- <footer>
+            <a href="#">Polityka prywatności</a>
+            <a href="#">Regulamin</a>
+            <a href="#">Kontakt</a>
+        </footer> -->
+
+        <!-- getElementsByTagName -->
+
+        <!-- <input type="text" placeholder="Imię">
+        <input type="text" placeholder="Nazwisko">
+        <input type="text" placeholder="Miasto">
+        <button onclick="pokazWszystkieInputy()">Pokaż dane</button>
+        <button onclick="pokazNazwisko()">Pokaż dane</button>
+        <p id="wynik"></p> -->
+
+        <!-- getElementsByClassName -->
+
+        <!-- <input type="text" class="pole" placeholder="Imię">
+        <input type="text" class="pole" placeholder="Nazwisko">
+        <input type="number" class="pole" placeholder="Wiek">
+        <input type="text" placeholder="Miasto">
+
+        <button onclick="pokazWszystkie()">Pokaż wartości pól z przypisaną klasę</button>
+        <button onclick="pokazDrugi()">Pokaż wartość tylko drugiego pola z klasą w kolekcji</button>
+        <p id="wynik"></p> -->
+
+        <!-- <form name="logowanie">
+            <input type="text" name="login" placeholder="Login">
+            <input type="password" name="haslo" placeholder="Hasło">
+            <button type="button" onclick="pokazDane()">Pokaż dane</button>
+        </form>
+        <p id="wynik"></p> -->
+
+    <script>
+        // getElementById
+
+        // function pobierzImie() {
+        //     let input = document.getElementById("imie");
+        //     let wynik = document.getElementById("wynik");
+        //     wynik.innerHTML = "Wpisane imię: " + input.value;
+        // }
+
+        // querySelector()
+
+        // function zmienKolor() {
+        //     document.querySelector(".tekst").style.color = "blue";
+        // }
+
+        // querySelectorAll()
+
+        // let linkiStopki = document.querySelectorAll("footer a");
+        // for (let i = 0; i < linkiStopki.length; i++) {
+        //     linkiStopki[i].style.color = "gray";
+        // }
+
+        // getElementsByTagName
+
+        // function pokazWszystkieInputy() {
+        //     let inputy = document.getElementsByTagName("input");
+        //     let tekst = "Liczba pól input: " + inputy.length + "<br>";
+        
+        // for (let i = 0; i < inputy.length; i++) {
+        //         tekst += "Zawartość pola numer " + (i + 1) + ": " + inputy[i].value + "<br>";
+        //     }
+        //     document.getElementById("wynik").innerHTML = tekst;
+        //     return false;
+        // }
+        // function pokazNazwisko() { 
+        //     let nazwisko = document.getElementsByTagName("input")[1].value; 
+        //         document.getElementById("wynik").innerHTML = nazwisko;
+        // }
+        
+        // getElementsByClassName
+
+        // function pokazWszystkie() {
+        //     let pola = document.getElementsByClassName("pole");
+        //     let tekst = "";
+        //     // Wypisujemy wszystkie pola z klasy "pole"
+        //     for (let i = 0; i < pola.length; i++) {
+        //         tekst += "Zawartość pola numer " + (i + 1) + ": " + pola[i].value + "<br>";
+        //     }
+        //     document.getElementById("wynik").innerHTML = tekst;
+        // }
+        // function pokazDrugi() {
+        //     let pola = document.getElementsByClassName("pole");
+        //     // Wypisujemy tylko wartość z drugiego inputa z klasą "pole"
+        //     let nazwisko = pola[1].value;
+        //     document.getElementById("wynik").innerHTML = "Nazwisko: " + nazwisko;
+        // }
+
+        // function pokazDane() {
+        //     let form = document.forms["logowanie"];
+        //     let login = form["login"].value;
+        //     let haslo = form["haslo"].value;
+        //     document.getElementById("wynik").innerHTML = "Login: " + login + "<br>Hasło: " + haslo;
+        // }
+    </script>
+</body>
+</html>
